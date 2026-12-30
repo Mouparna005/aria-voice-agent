@@ -1,0 +1,495 @@
+{
+  "https://www.beasconsultancy.com/": {
+    "hash": "d143d74d894702c3",
+    "ids": [
+      "WEB_42099b4a_1",
+      "WEB_42099b4a_2",
+      "WEB_42099b4a_3",
+      "WEB_42099b4a_4",
+      "WEB_42099b4a_5",
+      "WEB_42099b4a_6",
+      "WEB_42099b4a_7",
+      "WEB_42099b4a_8",
+      "WEB_42099b4a_9",
+      "WEB_42099b4a_10",
+      "WEB_42099b4a_11"
+    ],
+    "updated_at": "2026-12-23 18:52:10"
+  },
+  "https://www.beasconsultancy.com/services": {
+    "hash": "c08cda6f36df42cc",
+    "ids": [
+      "WEB_d109d728_1",
+      "WEB_d109d728_2",
+      "WEB_d109d728_3",
+      "WEB_d109d728_4",
+      "WEB_d109d728_5",
+      "WEB_d109d728_6",
+      "WEB_d109d728_7",
+      "WEB_d109d728_8",
+      "WEB_d109d728_9",
+      "WEB_d109d728_10"
+    ],
+    "updated_at": "2026-12-23 18:56:02"
+  },
+  "https://www.beasconsultancy.com/contact": {
+    "hash": "714b879435442936",
+    "ids": [
+      "WEB_eda4eb3e_1",
+      "WEB_eda4eb3e_2",
+      "WEB_eda4eb3e_3",
+      "WEB_eda4eb3e_4",
+      "WEB_eda4eb3e_5"
+    ],
+    "updated_at": "2026-12-23 18:58:46"
+  },
+  "https://www.beasconsultancy.com/blogs": {
+    "hash": "5ec0929be83ce2e5",
+    "ids": [
+      "WEB_de57d26a_1",
+      "WEB_de57d26a_2",
+      "WEB_de57d26a_3",
+      "WEB_de57d26a_4",
+      "WEB_de57d26a_5",
+      "WEB_de57d26a_6",
+      "WEB_de57d26a_7"
+    ],
+    "updated_at": "2026-12-23 19:01:19"
+  },
+  "https://www.beasconsultancy.com/services/analytics-and-ai": {
+    "hash": "6ab78d0aececca27",
+    "ids": [
+      "WEB_7e71b05c_1",
+      "WEB_7e71b05c_2",
+      "WEB_7e71b05c_3",
+      "WEB_7e71b05c_4",
+      "WEB_7e71b05c_5",
+      "WEB_7e71b05c_6",
+      "WEB_7e71b05c_7",
+      "WEB_7e71b05c_8",
+      "WEB_7e71b05c_9"
+    ],
+    "updated_at": "2026-12-23 19:04:53"
+  },
+  "https://www.beasconsultancy.com/services/digital-transformation": {
+    "hash": "e1ff4a535d52df0d",
+    "ids": [
+      "WEB_f0ccd2c1_1",
+      "WEB_f0ccd2c1_2",
+      "WEB_f0ccd2c1_3",
+      "WEB_f0ccd2c1_4",
+      "WEB_f0ccd2c1_5",
+      "WEB_f0ccd2c1_6",
+      "WEB_f0ccd2c1_7",
+      "WEB_f0ccd2c1_8",
+      "WEB_f0ccd2c1_9",
+      "WEB_f0ccd2c1_10"
+    ],
+    "updated_at": "2026-12-23 19:14:16"
+  },
+  "https://www.beasconsultancy.com/services/application-development": {
+    "hash": "626ebd4e868c02a4",
+    "ids": [
+      "WEB_4d646f70_1",
+      "WEB_4d646f70_2",
+      "WEB_4d646f70_3",
+      "WEB_4d646f70_4",
+      "WEB_4d646f70_5",
+      "WEB_4d646f70_6",
+      "WEB_4d646f70_7",
+      "WEB_4d646f70_8",
+      "WEB_4d646f70_9",
+      "WEB_4d646f70_10",
+      "WEB_4d646f70_11",
+      "WEB_4d646f70_12",
+      "WEB_4d646f70_13",
+      "WEB_4d646f70_14",
+      "WEB_4d646f70_15",
+      "WEB_4d646f70_16",
+      "WEB_4d646f70_17"
+    ],
+    "updated_at": "2026-12-23 19:19:54"
+  },
+  "https://www.beasconsultancy.com/services/application-maintenance": {
+    "hash": "3390f4f394257821",
+    "ids": [
+      "WEB_b531888a_1",
+      "WEB_b531888a_2",
+      "WEB_b531888a_3",
+      "WEB_b531888a_4",
+      "WEB_b531888a_5",
+      "WEB_b531888a_6",
+      "WEB_b531888a_7"
+    ],
+    "updated_at": "2026-12-23 19:22:31"
+  },
+  "https://www.beasconsultancy.com/services/cloud-and-devops-services": {
+    "hash": "6c2947796a79efa6",
+    "ids": [
+      "WEB_dd01a37c_1",
+      "WEB_dd01a37c_2",
+      "WEB_dd01a37c_3",
+      "WEB_dd01a37c_4",
+      "WEB_dd01a37c_5",
+      "WEB_dd01a37c_6",
+      "WEB_dd01a37c_7",
+      "WEB_dd01a37c_8"
+    ],
+    "updated_at": "2026-12-23 19:25:12"
+  },
+  "https://www.beasconsultancy.com/services/cybersecurity-services": {
+    "hash": "1ab8e0552e6e27fa",
+    "ids": [
+      "WEB_34fe493b_1",
+      "WEB_34fe493b_2",
+      "WEB_34fe493b_3",
+      "WEB_34fe493b_4",
+      "WEB_34fe493b_5"
+    ],
+    "updated_at": "2026-12-23 19:27:01"
+  },
+  "https://www.beasconsultancy.com/services/ui-ux": {
+    "hash": "fcbd07fc28ab8c74",
+    "ids": [
+      "WEB_760b0d97_1",
+      "WEB_760b0d97_2",
+      "WEB_760b0d97_3",
+      "WEB_760b0d97_4",
+      "WEB_760b0d97_5"
+    ],
+    "updated_at": "2026-12-23 19:29:08"
+  },
+  "https://www.beasconsultancy.com/services/professional-services": {
+    "hash": "3034a1d143971987",
+    "ids": [
+      "WEB_87d45934_1",
+      "WEB_87d45934_2",
+      "WEB_87d45934_3",
+      "WEB_87d45934_4",
+      "WEB_87d45934_5"
+    ],
+    "updated_at": "2026-12-23 19:31:05"
+  },
+  "https://www.beasconsultancy.com/about": {
+    "hash": "4ca36a060aed54b8",
+    "ids": [
+      "WEB_69bbc6be_1",
+      "WEB_69bbc6be_2",
+      "WEB_69bbc6be_3",
+      "WEB_69bbc6be_4",
+      "WEB_69bbc6be_5",
+      "WEB_69bbc6be_6",
+      "WEB_69bbc6be_7",
+      "WEB_69bbc6be_8",
+      "WEB_69bbc6be_9"
+    ],
+    "updated_at": "2026-12-23 19:34:07"
+  },
+  "https://www.beasconsultancy.com/career": {
+    "hash": "971db884d72444b8",
+    "ids": [
+      "WEB_d26db179_1",
+      "WEB_d26db179_2",
+      "WEB_d26db179_3",
+      "WEB_d26db179_4",
+      "WEB_d26db179_5",
+      "WEB_d26db179_6"
+    ],
+    "updated_at": "2026-12-23 19:36:47"
+  },
+  "https://www.beasconsultancy.com/skills": {
+    "hash": "6fe3c7701e7e5788",
+    "ids": [
+      "WEB_ff485b66_1",
+      "WEB_ff485b66_2",
+      "WEB_ff485b66_3",
+      "WEB_ff485b66_4",
+      "WEB_ff485b66_5"
+    ],
+    "updated_at": "2026-12-23 19:40:11"
+  },
+  "https://www.beasconsultancy.com/industries/media-and-entertainment": {
+    "hash": "0e9fcf633bff1c02",
+    "ids": [
+      "WEB_3da534d4_1",
+      "WEB_3da534d4_2",
+      "WEB_3da534d4_3",
+      "WEB_3da534d4_4",
+      "WEB_3da534d4_5",
+      "WEB_3da534d4_6"
+    ],
+    "updated_at": "2026-12-23 19:42:18"
+  },
+  "https://www.beasconsultancy.com/privacypolicy": {
+    "hash": "d346a40f8a1406ae",
+    "ids": [
+      "WEB_1eefdcb2_1",
+      "WEB_1eefdcb2_2",
+      "WEB_1eefdcb2_3",
+      "WEB_1eefdcb2_4",
+      "WEB_1eefdcb2_5",
+      "WEB_1eefdcb2_6",
+      "WEB_1eefdcb2_7",
+      "WEB_1eefdcb2_8",
+      "WEB_1eefdcb2_9",
+      "WEB_1eefdcb2_10",
+      "WEB_1eefdcb2_11",
+      "WEB_1eefdcb2_12",
+      "WEB_1eefdcb2_13",
+      "WEB_1eefdcb2_14"
+    ],
+    "updated_at": "2026-12-23 19:47:10"
+  },
+  "https://www.beasconsultancy.com/industries": {
+    "hash": "4cbf7910158aa277",
+    "ids": [
+      "WEB_fedfa47f_1",
+      "WEB_fedfa47f_2",
+      "WEB_fedfa47f_3",
+      "WEB_fedfa47f_4",
+      "WEB_fedfa47f_5",
+      "WEB_fedfa47f_6",
+      "WEB_fedfa47f_7",
+      "WEB_fedfa47f_8",
+      "WEB_fedfa47f_9"
+    ],
+    "updated_at": "2026-12-23 19:50:17"
+  },
+  "https://www.beasconsultancy.com/industries/banking-insurance-and-finance": {
+    "hash": "8348e5fe064834f8",
+    "ids": [
+      "WEB_a2caba75_1",
+      "WEB_a2caba75_2",
+      "WEB_a2caba75_3",
+      "WEB_a2caba75_4",
+      "WEB_a2caba75_5",
+      "WEB_a2caba75_6",
+      "WEB_a2caba75_7"
+    ],
+    "updated_at": "2026-12-30 11:42:58"
+  },
+  "https://www.beasconsultancy.com/industries/e-business": {
+    "hash": "2cc620b37a6c3546",
+    "ids": [
+      "WEB_683ca2b7_1",
+      "WEB_683ca2b7_2",
+      "WEB_683ca2b7_3",
+      "WEB_683ca2b7_4"
+    ],
+    "updated_at": "2026-12-30 11:42:59"
+  },
+  "https://www.beasconsultancy.com/industries/government": {
+    "hash": "9f161a3e79e9bfa0",
+    "ids": [
+      "WEB_9ab9f882_1",
+      "WEB_9ab9f882_2",
+      "WEB_9ab9f882_3",
+      "WEB_9ab9f882_4",
+      "WEB_9ab9f882_5",
+      "WEB_9ab9f882_6",
+      "WEB_9ab9f882_7"
+    ],
+    "updated_at": "2026-12-24 13:54:09"
+  },
+  "https://www.beasconsultancy.com/industries/healthcare-and-wellness": {
+    "hash": "7ba455cb98ab3e42",
+    "ids": [
+      "WEB_1bb640cf_1",
+      "WEB_1bb640cf_2",
+      "WEB_1bb640cf_3",
+      "WEB_1bb640cf_4",
+      "WEB_1bb640cf_5"
+    ],
+    "updated_at": "2026-12-24 13:55:42"
+  },
+  "https://www.beasconsultancy.com/industries/manufacturing": {
+    "hash": "eb9aae32a36a9cd8",
+    "ids": [
+      "WEB_d17c0760_1",
+      "WEB_d17c0760_2",
+      "WEB_d17c0760_3",
+      "WEB_d17c0760_4",
+      "WEB_d17c0760_5"
+    ],
+    "updated_at": "2026-12-24 13:57:31"
+  },
+  "https://www.beasconsultancy.com": {
+    "hash": "d143d74d894702c3",
+    "ids": [
+      "WEB_42099b4a_1",
+      "WEB_42099b4a_2",
+      "WEB_42099b4a_3",
+      "WEB_42099b4a_4",
+      "WEB_42099b4a_5",
+      "WEB_42099b4a_6",
+      "WEB_42099b4a_7",
+      "WEB_42099b4a_8",
+      "WEB_42099b4a_9",
+      "WEB_42099b4a_10",
+      "WEB_42099b4a_11"
+    ],
+    "updated_at": "2026-12-24 13:48:15"
+  },
+  "https://www.beasconsultancy.com/blogs/react-hidden-limitation": {
+    "hash": "2317dd55bc382e6c",
+    "ids": [
+      "WEB_af98f630_1",
+      "WEB_af98f630_2",
+      "WEB_af98f630_3",
+      "WEB_af98f630_4",
+      "WEB_af98f630_5",
+      "WEB_af98f630_6",
+      "WEB_af98f630_7",
+      "WEB_af98f630_8",
+      "WEB_af98f630_9",
+      "WEB_af98f630_10"
+    ],
+    "updated_at": "2026-12-24 14:01:25"
+  },
+  "https://www.beasconsultancy.com/blogs/the-actual-roi-of-ux": {
+    "hash": "1c3161db85cef04d",
+    "ids": [
+      "WEB_30bca788_1"
+    ],
+    "updated_at": "2026-12-30 11:43:02"
+  },
+  "https://www.beasconsultancy.com/blogs/beyond-code-generation": {
+    "hash": "1bc7bf28c0d31dd0",
+    "ids": [
+      "WEB_a3e1b4c6_1"
+    ],
+    "updated_at": "2026-12-30 11:43:02"
+  },
+  "https://www.beasconsultancy.com/blogs/cloud-computing-reduces": {
+    "hash": "c1fe4590b8aaf5be",
+    "ids": [
+      "WEB_a98ea230_1",
+      "WEB_a98ea230_2",
+      "WEB_a98ea230_3",
+      "WEB_a98ea230_4",
+      "WEB_a98ea230_5",
+      "WEB_a98ea230_6",
+      "WEB_a98ea230_7",
+      "WEB_a98ea230_8",
+      "WEB_a98ea230_9",
+      "WEB_a98ea230_10",
+      "WEB_a98ea230_11",
+      "WEB_a98ea230_12",
+      "WEB_a98ea230_13"
+    ],
+    "updated_at": "2026-12-24 14:18:56"
+  },
+  "https://www.beasconsultancy.com/blogs/revolutionizing-mobile-application": {
+    "hash": "0864c8ca3ab7c77a",
+    "ids": [
+      "WEB_e04e2858_1",
+      "WEB_e04e2858_2",
+      "WEB_e04e2858_3",
+      "WEB_e04e2858_4",
+      "WEB_e04e2858_5",
+      "WEB_e04e2858_6",
+      "WEB_e04e2858_7",
+      "WEB_e04e2858_8",
+      "WEB_e04e2858_9",
+      "WEB_e04e2858_10",
+      "WEB_e04e2858_11",
+      "WEB_e04e2858_12",
+      "WEB_e04e2858_13",
+      "WEB_e04e2858_14",
+      "WEB_e04e2858_15",
+      "WEB_e04e2858_16",
+      "WEB_e04e2858_17",
+      "WEB_e04e2858_18",
+      "WEB_e04e2858_19",
+      "WEB_e04e2858_20",
+      "WEB_e04e2858_21",
+      "WEB_e04e2858_22",
+      "WEB_e04e2858_23",
+      "WEB_e04e2858_24",
+      "WEB_e04e2858_25",
+      "WEB_e04e2858_26",
+      "WEB_e04e2858_27",
+      "WEB_e04e2858_28"
+    ],
+    "updated_at": "2026-12-24 14:29:14"
+  },
+  "https://www.beasconsultancy.com/career/ai-engineer": {
+    "hash": "cc4b48d262c003c9",
+    "ids": [
+      "WEB_3910a64f_1",
+      "WEB_3910a64f_2",
+      "WEB_3910a64f_3",
+      "WEB_3910a64f_4",
+      "WEB_3910a64f_5",
+      "WEB_3910a64f_6",
+      "WEB_3910a64f_7",
+      "WEB_3910a64f_8"
+    ],
+    "updated_at": "2026-12-24 14:32:25"
+  },
+  "https://www.beasconsultancy.com/career/fullstack-dotnet-developer": {
+    "hash": "07fae28055dc5170",
+    "ids": [
+      "WEB_8359fcd1_1",
+      "WEB_8359fcd1_2",
+      "WEB_8359fcd1_3",
+      "WEB_8359fcd1_4",
+      "WEB_8359fcd1_5",
+      "WEB_8359fcd1_6",
+      "WEB_8359fcd1_7",
+      "WEB_8359fcd1_8"
+    ],
+    "updated_at": "2026-12-24 14:35:05"
+  },
+  "https://www.beasconsultancy.com/career/react-native-developer": {
+    "hash": "1674872d8fd034be",
+    "ids": [
+      "WEB_b7493afd_1",
+      "WEB_b7493afd_2",
+      "WEB_b7493afd_3",
+      "WEB_b7493afd_4",
+      "WEB_b7493afd_5",
+      "WEB_b7493afd_6",
+      "WEB_b7493afd_7"
+    ],
+    "updated_at": "2026-12-24 14:37:28"
+  },
+  "https://www.beasconsultancy.com/career/node-js-developer": {
+    "hash": "39f24c7f889b31ad",
+    "ids": [
+      "WEB_50c2dfa3_1",
+      "WEB_50c2dfa3_2",
+      "WEB_50c2dfa3_3",
+      "WEB_50c2dfa3_4",
+      "WEB_50c2dfa3_5",
+      "WEB_50c2dfa3_6",
+      "WEB_50c2dfa3_7"
+    ],
+    "updated_at": "2026-12-24 14:39:51"
+  },
+  "https://www.beasconsultancy.com/career/react-js-developer": {
+    "hash": "aa3b0f9166bdf9a3",
+    "ids": [
+      "WEB_22c7ec91_1",
+      "WEB_22c7ec91_2",
+      "WEB_22c7ec91_3",
+      "WEB_22c7ec91_4",
+      "WEB_22c7ec91_5",
+      "WEB_22c7ec91_6",
+      "WEB_22c7ec91_7"
+    ],
+    "updated_at": "2026-12-24 14:42:26"
+  },
+  "https://www.beasconsultancy.com/career/anyskill": {
+    "hash": "22eb785ce67628b3",
+    "ids": [
+      "WEB_78083836_1",
+      "WEB_78083836_2",
+      "WEB_78083836_3",
+      "WEB_78083836_4",
+      "WEB_78083836_5",
+      "WEB_78083836_6"
+    ],
+    "updated_at": "2026-12-24 14:44:24"
+  }
+}

@@ -1,0 +1,21 @@
+records: 164 | knowledge facts: 82 | real transcripts used: 429
+samples: 4025 (train 3824, val 201) | positive 3422 | refusal 603
+by language and source:
+  bn-IN dataset: 797
+  bn-IN misheard: 144
+  bn-IN real_transcript: 132
+  bn-IN refusal: 195
+  en-IN dataset: 1031
+  en-IN misheard: 127
+  en-IN real_transcript: 197
+  en-IN refusal: 213
+  hi-IN dataset: 746
+  hi-IN misheard: 148
+  hi-IN real_transcript: 100
+  hi-IN refusal: 195
+by situation:
+  exact: 1375
+  out_of_domain: 120
+  two_facts: 1355
+  with_history: 692
+  wrong_facts: 483

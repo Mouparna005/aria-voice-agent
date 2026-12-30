@@ -1,0 +1,84 @@
+// voiceInput.js
+// Drop-in replacement for the ScriptProcessor + RMS logic in VoiceAssistant.
+//
+// Pipeline:  mic -> (AEC/NS/AGC from browser) -> RNNoise (neural denoise)
+//            -> Silero VAD (neural speech detection) -> callbacks
+//
+// npm i @ricky0123/vad-web @sapphi-red/web-noise-suppressor
+// Static assets must be served from /public (see setup notes in the chat reply).
+
+import { MicVAD } from '@ricky0123/vad-web';
+import { loadRnnoise, RnnoiseWorkletNode } from '@sapphi-red/web-noise-suppressor';
+
+const VAD_BASE = '/vad/';
+const RNNOISE_BASE = '/rnnoise/';
+
+export async function startVoiceInput({
+    rawStream,            // MediaStream from getUserMedia (with echoCancellation etc.)
+    onSpeechStart,        // VAD thinks speech began (may still be noise) -> duck/pause AI
+    onSpeechConfirmed,    // sustained speech (>= minSpeechMs) -> real barge-in
+    onMisfire,            // it was a short blip/noise -> resume AI
+    onSpeechEnd,          // (Float32Array @16kHz) full utterance, already trimmed by VAD
+}) {
+    // RNNoise only works at 48 kHz, so give it its own context.
+    const ctx = new (window.AudioContext || window.webkitAudioContext)({ sampleRate: 48000 });
+    if (ctx.state === 'suspended') await ctx.resume();
+
+    const source = ctx.createMediaStreamSource(rawStream);
+    const dest = ctx.createMediaStreamDestination();
+    const analyser = ctx.createAnalyser();      // for your equalizer UI
+    analyser.fftSize = 64;
+    analyser.smoothingTimeConstant = 0.6;
+
+    let denoiseNode = null;
+    try {
+        await ctx.audioWorklet.addModule(RNNOISE_BASE + 'workletProcessor.js');
+        const wasmBinary = await loadRnnoise({
+            url: RNNOISE_BASE + 'rnnoise.wasm',
+            simdUrl: RNNOISE_BASE + 'rnnoise_simd.wasm',
+        });
+        denoiseNode = new RnnoiseWorkletNode(ctx, { wasmBinary, maxChannels: 1 });
+        source.connect(denoiseNode);
+        denoiseNode.connect(dest);
+        denoiseNode.connect(analyser);
+    } catch (e) {
+        // Fall back to the browser-filtered mic instead of breaking the call.
+        console.warn('RNNoise unavailable, using raw mic:', e);
+        source.connect(dest);
+        source.connect(analyser);
+    }
+
+    const cleanStream = dest.stream;
+
+    const vad = await MicVAD.new({
+        getStream: async () => cleanStream,
+        // Serve these files from /public/vad (see setup notes)
+        baseAssetPath: VAD_BASE,
+        onnxWASMBasePath: VAD_BASE,
+
+        // Tuning (similar spirit to Ultravox frameActivationThreshold / minimumInterruptionDuration)
+        positiveSpeechThreshold: 0.6,   // higher = ignores more noise
+        negativeSpeechThreshold: 0.45,
+        minSpeechMs: 300,               // sustained speech needed to count as real (barge-in gate)
+        redemptionMs: 700,              // silence before the turn ends (like turnEndpointDelay)
+        preSpeechPadMs: 250,            // keeps the first syllable
+
+        onSpeechStart: () => onSpeechStart && onSpeechStart(),
+        onSpeechRealStart: () => onSpeechConfirmed && onSpeechConfirmed(),
+        onVADMisfire: () => onMisfire && onMisfire(),
+        onSpeechEnd: (audio) => onSpeechEnd && onSpeechEnd(audio), // Float32Array, 16 kHz
+    });
+
+    vad.start();
+
+    return {
+        analyser,
+        pause: () => vad.pause(),
+        resume: () => vad.start(),
+        stop: async () => {
+            try { vad.destroy(); } catch (e) {}
+            try { denoiseNode && denoiseNode.destroy && denoiseNode.destroy(); } catch (e) {}
+            try { await ctx.close(); } catch (e) {}
+        },
+    };
+}

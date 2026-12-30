@@ -1,0 +1,46 @@
+# Python & Environments
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+venv/
+.venv/
+env/
+conda-meta/
+
+# Secrets & Local Config
+.env
+.env.*
+!.env.example
+Backend/.env
+frontend/.env.local
+
+# Large Models, Vector DB & Caches
+Backend/models_cache/
+models_cache/
+*.gguf
+*.onnx
+*.onnx.data
+*.bin
+*.safetensors
+*.pt
+*.pth
+Backend/vector_db/
+Backend/audio_cache/
+Backend/logs/
+*.log
+
+# Node / Next.js Frontend
+frontend/node_modules/
+frontend/.next/
+frontend/out/
+node_modules/
+.next/
+
+# OS / Editor / Temp Lock Files
+.DS_Store
+Thumbs.db
+.~lock.*
+~$*
+.vscode/
+

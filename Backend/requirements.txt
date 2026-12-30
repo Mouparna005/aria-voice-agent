@@ -1,0 +1,45 @@
+# Local voice agent - Python packages (environment: voice_local, Python 3.11, CPU only)
+# No cloud service, no Ollama. Ear, search embedder, language detector and Piper run on ONNX Runtime;
+# the brain (fine-tuned Gemma 3 1B, GGUF) runs on llama.cpp through llama-cpp-python.
+# Install:
+#   pip install -r requirements.txt
+# llama-cpp-python: if pip tries to compile it and fails on Windows, use the prebuilt CPU wheel:
+#   pip install llama-cpp-python --prefer-binary --extra-index-url https://abetlen.github.io/llama-cpp-python/whl/cpu
+
+# Ear: IndicConformer (Bengali / Hindi, pure ONNX) and Parakeet (English)
+onnx-asr[cpu,hub]
+onnx
+
+# ONNX Runtime: ear, search embedder, Bengali/Hindi detector and Piper
+onnxruntime==1.31.0
+huggingface_hub
+tokenizers
+
+# Brain: Gemma 3 1B GGUF on llama.cpp
+llama-cpp-python>=0.3.8
+
+# Optional ONNX brain (AGENT_BRAIN_BACKEND=onnx): chat template, RAM report
+jinja2
+psutil
+
+# Language decision (English vs Bengali/Hindi from the words) and the answer check
+wordfreq
+
+# Voice: Piper
+piper-tts
+
+# Search: Chroma vector database (must stay 1.5.9 to read the existing vector_db folder)
+chromadb==1.5.9
+
+# Server, web page, microphone and audio
+fastapi
+uvicorn
+websockets
+flask
+sounddevice
+soundfile
+numpy
+scipy
+
+# Settings (.env)
+python-dotenv

@@ -1,0 +1,151 @@
+﻿=== 1. Where is the project root? (folders that contain ws_server.py + agent\) ===
+  D:\Agent_AI\Backend   agent\ folder: True
+  -> Project root: D:\Agent_AI\Backend
+
+=== 2. Project root contents ===
+  [DIR]  __pycache__
+  [DIR]  _incoming_clean
+  [DIR]  agent
+  [DIR]  audio_cache
+  [DIR]  logs
+  [DIR]  models_cache
+  [DIR]  noise_code_demo
+  [DIR]  scripts
+  [DIR]  temp_audio
+  [DIR]  templates
+  [DIR]  training_data
+  [DIR]  uploads
+  [DIR]  vector_db
+  [DIR]  venv
+  [DIR]  voices
+           0 KB  .~lock.agent_dataset_bn.csv#
+           8 KB  .env
+         529 KB  agent_dataset_bn.csv
+           0 KB  config.py
+          18 KB  generate_training_data.py
+          88 KB  knowledge_facts.csv
+       3,140 KB  missed_questions.csv
+           1 KB  requirements.txt
+           5 KB  requriments.text
+       2,051 KB  training_data.zip
+          24 KB  voice_chat.py
+           2 KB  web_app.py
+          20 KB  ws_server.py
+
+=== 3. agent\ folder ===
+           0 KB  __init__.py   (modified 2026-11-23 13:34)
+           5 KB  brain_gguf.py   (modified 2026-11-23 12:11)
+          17 KB  brain_onnx.py   (modified 2026-11-23 13:34)
+           1 KB  config.py   (modified 2026-11-23 13:34)
+           6 KB  conformer_onnx.py   (modified 2026-11-23 13:34)
+           6 KB  conversation_end.py   (modified 2026-11-23 13:34)
+           3 KB  embed_onnx.py   (modified 2026-11-23 13:34)
+           4 KB  lid_onnx.py   (modified 2026-11-23 13:34)
+          49 KB  local_speech.py   (modified 2026-11-23 13:34)
+          41 KB  local_speech_backup.py   (modified 2026-11-23 13:34)
+           3 KB  prosody.py   (modified 2026-11-23 13:34)
+         129 KB  realtime_pipeline.py   (modified 2026-11-25 18:06)
+          25 KB  retriever.py   (modified 2026-11-25 16:55)
+           4 KB  server_logger.py   (modified 2026-11-23 13:34)
+           6 KB  silero_vad.py   (modified 2026-11-23 13:34)
+           6 KB  streamer.py   (modified 2026-11-23 13:34)
+          11 KB  vector_store.py   (modified 2026-11-23 13:34)
+
+=== models_cache\ ===
+    7,95,178 KB  beas-gemma-3-1b-Q4_K_M.gguf
+    7,87,166 KB  gemma-3-1b-it.Q4_K_M.gguf
+  [DIR]  gemma-4-E2B-it-onnx   (3,478 MB)
+           5 KB  indic_conformer_params.npz
+  [DIR]  indic-conformer-onnx   (2,438 MB)
+  [DIR]  lang-id-voxlingua107-onnx   (82 MB)
+  [DIR]  multilingual-e5-small-onnx   (465 MB)
+
+=== voices\ ===
+      74,983 KB  bn_BD-google-medium.onnx
+           5 KB  bn_BD-google-medium.onnx.json
+      61,720 KB  en_US-lessac-medium.onnx
+           5 KB  en_US-lessac-medium.onnx.json
+      62,027 KB  hi_IN-priyamvada-medium.onnx
+           5 KB  hi_IN-priyamvada-medium.onnx.json
+
+=== training_data\ ===
+      11,817 KB  gemma_rag_dataset_full.jsonl
+      10,671 KB  gemma_rag_train.jsonl
+       1,146 KB  gemma_rag_val.jsonl
+           3 KB  train_gemma_colab.py
+
+=== aria_brain_update\ ===
+  (missing)
+
+=== vector_db\ ===
+  [DIR]  69a391be-61b8-4d5b-b6ec-54579223272f   (5 MB)
+  [DIR]  7bbdee58-87e4-49ce-826e-32f019cef857   (5 MB)
+  [DIR]  9132008a-238b-4589-b2d1-1399c4ca28b8   (5 MB)
+  [DIR]  95c9d6a0-3c3b-4d87-ab68-3a32844076ad   (2 MB)
+  [DIR]  cb3b7eaa-b28b-4a98-b43e-997e1ee09086   (5 MB)
+       7,600 KB  chroma.sqlite3
+  [DIR]  e4ed81dd-dbb1-4876-9e75-ea9368d553bd   (5 MB)
+           0 KB  signature.txt
+
+=== 4. Required files (OK / MISSING) ===
+  OK       ws_server.py
+  OK       voice_chat.py
+  OK       web_app.py
+  OK       .env
+  OK       requirements.txt
+  OK       agent_dataset_bn.csv
+  OK       knowledge_facts.csv
+  OK       missed_questions.csv
+  OK       agent\__init__.py
+  OK       agent\config.py
+  OK       agent\realtime_pipeline.py
+  OK       agent\brain_gguf.py
+  OK       agent\brain_onnx.py
+  OK       agent\retriever.py
+  OK       agent\vector_store.py
+  OK       agent\local_speech.py
+  OK       agent\streamer.py
+  OK       agent\prosody.py
+  OK       agent\conversation_end.py
+  OK       agent\silero_vad.py
+  OK       agent\embed_onnx.py
+  OK       agent\lid_onnx.py
+  OK       agent\conformer_onnx.py
+  OK       agent\server_logger.py
+  OK       models_cache\gemma-3-1b-it.Q4_K_M.gguf
+  OK       models_cache\multilingual-e5-small-onnx
+  OK       models_cache\lang-id-voxlingua107-onnx
+  OK       models_cache\indic_conformer_params.npz
+  OK       vector_db
+  OK       voices
+  MISSING  aria_brain_update\ANTIGRAVITY_PROMPT.md
+  GGUF models found:
+    777 MB  models_cache\beas-gemma-3-1b-Q4_K_M.gguf
+    769 MB  models_cache\gemma-3-1b-it.Q4_K_M.gguf
+
+=== 5. .env (only the brain settings; no secrets are printed) ===
+  AGENT_BRAIN_BACKEND=gguf
+  AGENT_ALWAYS_USE_BRAIN=facts
+  AGENT_GGUF_MODEL_PATH=models_cache\gemma-3-1b-it.Q4_K_M.gguf
+  AGENT_GGUF_THREADS=8
+  AGENT_GGUF_CTX=1024
+  AGENT_BRAIN_MAX_TOKENS=65
+  WARNING: a Hugging Face token is still written in .env
+
+=== 6. Python environment ===
+  conda env: voice_local
+  python   : Python 3.11.17
+  path     : C:\Users\BeasDeveloper\anaconda3\envs\voice_local\python.exe
+  llama-cpp-python   0.3.36
+  onnxruntime        1.31.0
+  chromadb           1.5.9
+  wordfreq           3.1.1
+  onnx-asr           0.12.0
+  piper-tts          1.8.0
+  fastapi            0.142.4
+  python-dotenv      1.2.4
+  numpy              2.4.6
+
+=== 7. CPU and memory ===
+  CPU: Intel(R) Core(TM) i7-10850H CPU @ 2.70GHz
+  Physical cores: 6 | Logical processors: 12 | RAM: 15.6 GB
